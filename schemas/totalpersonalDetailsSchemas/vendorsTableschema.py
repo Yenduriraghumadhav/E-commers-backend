@@ -13,7 +13,7 @@ class VendorSchema(BaseModel):
     vendore_Renter_Password: str
     seller_id : str
     images: Optional[str] = None
-    role: Optional[str] = "vendore"
+    role: Optional[str] = "vendor"
 
     @model_validator(mode="after")
     def check_password(self):

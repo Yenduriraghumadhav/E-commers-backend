@@ -70,7 +70,7 @@ async def create_vendor(vendor: VendorSchema,response: Response):
 
     vendor_data["seller_id"] = seller_id
 
-    vendor_data["role"] = "vendore"
+    vendor_data["role"] = "vendor"
 
     now = datetime.now(timezone.utc)
 
@@ -92,7 +92,7 @@ async def create_vendor(vendor: VendorSchema,response: Response):
     jwt_payload = {
         "seller_id": seller_id,
         "vendore_email": vendor.vendore_email,
-        "role": "vendore",
+        "role": "vendor",
         "expires_at" : expire
     }
 
@@ -133,7 +133,7 @@ async def create_vendor(vendor: VendorSchema,response: Response):
         "message": "Vendor successfully added",
         "seller_id": seller_id,
         "vendore_email" : vendor.vendore_email,
-        "role" : "vendore"
+        "role" : "vendor"
     }
 
 class VendorUpdateSchema(BaseModel):

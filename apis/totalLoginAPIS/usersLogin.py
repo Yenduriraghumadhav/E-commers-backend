@@ -117,7 +117,7 @@ def usersLoginChecking(data: LoginRequest, response: Response):
         value=token,
         max_age=15 * 60,
         httponly=True,
-        secure=True,
+        secure=False,
         samesite="lax"
     )
     response.set_cookie(
@@ -125,7 +125,7 @@ def usersLoginChecking(data: LoginRequest, response: Response):
         value=email,
         max_age=15 * 60,
         httponly=True,
-        secure=True,
+        secure=False,
         samesite="lax"
     )
     logger.info(f"Login successful | email={email}")

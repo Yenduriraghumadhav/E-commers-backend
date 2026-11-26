@@ -57,7 +57,7 @@ async def WhishListAPi( productId :str , userEmail : str , jwt_Token: str | None
         )
         return {
             "status": "success",
-            "message" : "Product already exists in wishlist DB"
+            "message" : "Product already add to wishlist"
         }
 
     if not alreadyExisting:
