@@ -20467,3 +20467,135 @@ TypeError: HTTPException() takes no keyword arguments
 2026-11-26 12:54:16,725 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghu.m@payswiff.com
 2026-11-26 13:01:49,877 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
 2026-11-26 13:01:52,637 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 13:04:10,108 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 14:58:09,937 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-11-26 14:58:10,310 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-11-26 14:58:10,660 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-11-26 14:58:10,660 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-11-26 14:58:10,663 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-11-26 14:58:10,780 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-11-26 14:58:10,782 | INFO | EcommerceApp | vendorsLogin.py:164 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-11-26 14:58:47,840 | ERROR | EcommerceApp | vendors__personalDetailsAPIS.py:406 | Vendor access token was not provided
+2026-11-26 15:56:32,326 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 16:01:07,376 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 16:01:46,903 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 16:10:13,289 | INFO | EcommerceApp | users_personalDetailsAPIS.py:130 | OTP generated and saved | email=raghumadhav2002@gmail.com
+2026-11-26 16:10:18,537 | INFO | EcommerceApp | users_personalDetailsAPIS.py:71 | OTP email sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 16:10:18,537 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 16:10:21,864 | INFO | EcommerceApp | users_personalDetailsAPIS.py:130 | OTP generated and saved | email=raghumadhav2002@gmail.com
+2026-11-26 16:10:27,010 | INFO | EcommerceApp | users_personalDetailsAPIS.py:71 | OTP email sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 16:10:27,010 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 16:48:51,132 | INFO | EcommerceApp | users_personalDetailsAPIS.py:130 | OTP generated and saved | email=raghu.m@payswiff.com
+2026-11-26 16:48:56,414 | INFO | EcommerceApp | users_personalDetailsAPIS.py:71 | OTP email sent successfully | email=raghu.m@payswiff.com
+2026-11-26 16:48:56,415 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghu.m@payswiff.com
+2026-11-26 18:06:45,987 | INFO | EcommerceApp | users_personalDetailsAPIS.py:130 | OTP generated and saved | email=raghumadhav2002@gmail.com
+2026-11-26 18:06:52,380 | INFO | EcommerceApp | users_personalDetailsAPIS.py:71 | OTP email sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 18:06:52,381 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghumadhav2002@gmail.com
+2026-11-26 18:07:25,833 | INFO | EcommerceApp | users_personalDetailsAPIS.py:186 | OTP expiry validation successful | email=raghumadhav2002@gmail.com
+2026-11-26 18:07:25,843 | WARNING | EcommerceApp | users_personalDetailsAPIS.py:212 | Invalid phone number format | email=raghumadhav2002@gmail.com
+2026-11-26 18:14:42,611 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:14:47,617 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:52:53,743 | INFO | EcommerceApp | users_personalDetailsAPIS.py:130 | OTP generated and saved | email=raghu.m@payswiff.com
+2026-11-26 18:52:58,941 | INFO | EcommerceApp | users_personalDetailsAPIS.py:71 | OTP email sent successfully | email=raghu.m@payswiff.com
+2026-11-26 18:52:58,941 | INFO | EcommerceApp | users_personalDetailsAPIS.py:136 | OTP sent successfully | email=raghu.m@payswiff.com
+2026-11-26 18:53:10,845 | INFO | EcommerceApp | users_personalDetailsAPIS.py:186 | OTP expiry validation successful | email=raghu.m@payswiff.com
+2026-11-26 18:53:10,845 | WARNING | EcommerceApp | users_personalDetailsAPIS.py:212 | Invalid phone number format | email=raghu.m@payswiff.com
+2026-11-26 18:55:10,885 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:55:13,491 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:57:50,462 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:57:53,418 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:58:18,921 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:59:32,433 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:59:36,923 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 18:59:39,673 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-26 19:01:29,912 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-27 11:17:56,374 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-27 11:18:05,514 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-27 11:18:08,552 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-27 11:24:01,050 | INFO | EcommerceApp | users_personalDetailsAPIS.py:131 | OTP generated and saved | email=raghu.m@payswiff.com
+2026-11-27 11:24:06,526 | INFO | EcommerceApp | users_personalDetailsAPIS.py:72 | OTP email sent successfully | email=raghu.m@payswiff.com
+2026-11-27 11:24:06,526 | INFO | EcommerceApp | users_personalDetailsAPIS.py:137 | OTP sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:18:15,020 | INFO | EcommerceApp | users_personalDetailsAPIS.py:131 | OTP generated and saved | email=raghu.m@payswiff.com
+2026-11-27 12:18:20,563 | INFO | EcommerceApp | users_personalDetailsAPIS.py:72 | OTP email sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:18:20,564 | INFO | EcommerceApp | users_personalDetailsAPIS.py:137 | OTP sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:27:09,854 | INFO | EcommerceApp | users_personalDetailsAPIS.py:131 | OTP generated and saved | email=raghu.m@payswiff.com
+2026-11-27 12:27:15,148 | INFO | EcommerceApp | users_personalDetailsAPIS.py:72 | OTP email sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:27:15,148 | INFO | EcommerceApp | users_personalDetailsAPIS.py:137 | OTP sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:27:28,724 | INFO | EcommerceApp | users_personalDetailsAPIS.py:187 | OTP expiry validation successful | email=raghu.m@payswiff.com
+2026-11-27 12:27:29,113 | INFO | EcommerceApp | users_personalDetailsAPIS.py:292 | User created successfully | email=raghu.m@payswiff.com | user_id=6b0929d9305c240bba4bda81
+2026-11-27 12:27:29,145 | INFO | EcommerceApp | users_personalDetailsAPIS.py:320 | Email verified successfully | email=raghu.m@payswiff.com
+2026-11-27 12:27:29,146 | INFO | EcommerceApp | users_personalDetailsAPIS.py:334 | JWT payload created | email=raghu.m@payswiff.com
+2026-11-27 12:27:29,239 | INFO | EcommerceApp | users_personalDetailsAPIS.py:354 | JWT saved successfully | email=raghu.m@payswiff.com
+2026-11-27 12:27:29,268 | INFO | EcommerceApp | users_personalDetailsAPIS.py:370 | Verified OTP deleted | email=raghu.m@payswiff.com
+2026-11-27 12:27:29,273 | INFO | EcommerceApp | users_personalDetailsAPIS.py:392 | Cookies sent successfully | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,290 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,608 | INFO | EcommerceApp | usersLogin.py:69 | Password verification successful | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,608 | DEBUG | EcommerceApp | usersLogin.py:90 | Vendor JWT generated | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,707 | INFO | EcommerceApp | usersLogin.py:105 | Login successful | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,708 | INFO | EcommerceApp | usersLogin.py:131 | Login successful | email=raghu.m@payswiff.com
+2026-11-27 12:50:13,851 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-11-27 12:50:16,327 | INFO | EcommerceApp | UsersWishListAPI.py:193 | Wishlist not found | email=raghu.m@payswiff.com
+2026-11-27 12:50:16,910 | WARNING | EcommerceApp | userOrdersAPI.py:359 | No orders found for raghu.m@payswiff.com
+2026-11-27 12:50:16,918 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-11-27 12:50:16,918 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghu.m@payswiff.com, role=user
+2026-11-27 12:50:18,779 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-11-27 12:50:19,476 | WARNING | EcommerceApp | userOrdersAPI.py:359 | No orders found for raghu.m@payswiff.com
+2026-11-27 12:50:19,477 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-11-27 12:50:19,477 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghu.m@payswiff.com, role=user
+2026-11-27 12:50:20,400 | INFO | EcommerceApp | UsersWishListAPI.py:193 | Wishlist not found | email=raghu.m@payswiff.com
+2026-11-27 12:50:21,649 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghu.m@payswiff.com | count=0
+2026-11-27 12:50:21,649 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:171 | Cart is empty | email=raghu.m@payswiff.com
+2026-11-27 12:50:23,144 | INFO | EcommerceApp | UsersWishListAPI.py:193 | Wishlist not found | email=raghu.m@payswiff.com
+2026-11-27 12:50:24,286 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghu.m@payswiff.com | count=0
+2026-11-27 12:50:24,286 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:171 | Cart is empty | email=raghu.m@payswiff.com
+2026-11-27 12:50:29,356 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-11-27 12:51:05,862 | INFO | EcommerceApp | userLogoutAPIS.py:46 | User logged out successfully.
+2026-11-27 15:35:47,420 | WARNING | EcommerceApp | VendoresForgotPassword.py:61 | Vendor Email Not Found in DB | Email: raghu.m@payswiff.com
+2026-11-27 15:36:18,261 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 15:36:18,262 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 15:36:18,334 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 15:36:23,851 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 15:45:25,531 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 15:45:25,532 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 15:45:25,604 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 15:45:31,428 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:11:19,958 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:11:19,959 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:11:20,029 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:11:25,125 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:18:15,477 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:18:15,477 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:18:15,546 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:18:20,595 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:20:10,111 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:20:10,112 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:20:10,177 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:20:15,345 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:20:21,660 | INFO | EcommerceApp | VendoresForgotPassword.py:273 | Vendor email and OTP verified successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:23:30,600 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:23:30,600 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:23:30,669 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:23:35,928 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:23:40,737 | INFO | EcommerceApp | VendoresForgotPassword.py:273 | Vendor email and OTP verified successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:05,671 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:05,672 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:05,732 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:11,022 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:22,056 | INFO | EcommerceApp | VendoresForgotPassword.py:273 | Vendor email and OTP verified successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:28,330 | INFO | EcommerceApp | VendoresForgotPassword.py:322 | Vendor reset JWT decoded | Token Email: raghumadhav1998@gmail.com
+2026-11-27 16:25:28,785 | INFO | EcommerceApp | VendoresForgotPassword.py:538 | Vendor password reset successful | Email: raghumadhav1998@gmail.com
+2026-11-27 16:31:46,243 | INFO | EcommerceApp | VendoresForgotPassword.py:68 | Vendor Email found in DB | Email: raghumadhav1998@gmail.com
+2026-11-27 16:31:46,243 | INFO | EcommerceApp | VendoresForgotPassword.py:72 | Vendor OTP generated | Email: raghumadhav1998@gmail.com
+2026-11-27 16:31:46,309 | INFO | EcommerceApp | VendoresForgotPassword.py:98 | Vendor OTP saved successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:31:51,677 | INFO | EcommerceApp | VendoresForgotPassword.py:143 | Vendor verification email sent successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:32:02,174 | INFO | EcommerceApp | VendoresForgotPassword.py:273 | Vendor email and OTP verified successfully | Email: raghumadhav1998@gmail.com
+2026-11-27 16:32:13,544 | INFO | EcommerceApp | VendoresForgotPassword.py:322 | Vendor reset JWT decoded | Token Email: raghumadhav1998@gmail.com
+2026-11-27 16:32:14,046 | INFO | EcommerceApp | VendoresForgotPassword.py:538 | Vendor password reset successful | Email: raghumadhav1998@gmail.com
+2026-11-27 16:32:19,817 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-11-27 16:32:19,844 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-11-27 16:32:20,183 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-11-27 16:32:20,183 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-11-27 16:32:20,186 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-11-27 16:32:20,276 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-11-27 16:32:20,276 | INFO | EcommerceApp | vendorsLogin.py:164 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-11-27 16:32:35,750 | ERROR | EcommerceApp | VendoreLogoutAPIS.py:16 | JWT token not provided

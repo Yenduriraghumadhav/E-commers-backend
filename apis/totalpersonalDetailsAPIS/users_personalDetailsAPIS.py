@@ -6,6 +6,7 @@ import re
 import smtplib
 from random import randint
 import phonenumbers
+from phonenumbers.phonenumberutil import NumberParseException
 from fastapi import HTTPException, Response, status , Cookie
 from fastapi import APIRouter
 from schemas.totalpersonalDetailsSchemas.usersTableSchema import UserSchema
