@@ -11,7 +11,7 @@ class VendorSchema(BaseModel):
     vendore_pincode: str
     vendore_password: str
     vendore_Renter_Password: str
-    seller_id : str
+    seller_id: Optional[str] = None
     images: Optional[str] = None
     role: Optional[str] = "vendor"
 

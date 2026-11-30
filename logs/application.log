@@ -20599,3 +20599,264 @@ TypeError: HTTPException() takes no keyword arguments
 2026-11-27 16:32:20,276 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
 2026-11-27 16:32:20,276 | INFO | EcommerceApp | vendorsLogin.py:164 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
 2026-11-27 16:32:35,750 | ERROR | EcommerceApp | VendoreLogoutAPIS.py:16 | JWT token not provided
+2026-11-27 17:16:54,557 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 11:46:38,127 | INFO | EcommerceApp | usersforgotPasswordAPIs.py:424 | Password reset successful | Email: raghumadhav1998@gmail.com
+2026-11-30 11:54:44,674 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 11:54:47,467 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 11:55:21,072 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 11:55:25,745 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:33,844 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:38,929 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:40,782 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:45,000 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:46,675 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:00:56,295 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:12,875 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:16,231 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:17,412 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:23,679 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:27,812 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:30,220 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:40,123 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:01:59,845 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:02:14,122 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:02:17,046 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 13:03:49,446 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:86 | Password hashing completed
+2026-11-30 13:03:49,490 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:90 | Vendor successfully added
+2026-11-30 13:03:49,491 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | POST http://localhost:8000/vendor_details
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\totalpersonalDetailsAPIS\vendors__personalDetailsAPIS.py", line 99, in create_vendor
+    token = jwt.encode(
+        jwt_payload,
+        JWT_SECRET_KEY,
+        algorithm=JWT_ALGORITHM
+    )
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\jwt\api_jwt.py", line 141, in encode
+    json_payload = self._encode_payload(
+        payload,
+        headers=headers,
+        json_encoder=json_encoder,
+    )
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\jwt\api_jwt.py", line 168, in _encode_payload
+    return json.dumps(
+           ~~~~~~~~~~^
+        payload,
+        ^^^^^^^^
+        separators=(",", ":"),
+        ^^^^^^^^^^^^^^^^^^^^^^
+        cls=json_encoder,
+        ^^^^^^^^^^^^^^^^^
+    ).encode("utf-8")
+    ^
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type datetime is not JSON serializable
+when serializing dict item 'expires_at'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2026-11-30 14:39:06,023 | WARNING | EcommerceApp | vendors__personalDetailsAPIS.py:47 | Vendor already exists
+2026-11-30 14:40:34,362 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghu.m@payswiff.com
+2026-11-30 14:40:34,406 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghu.m@payswiff.com
+2026-11-30 14:40:34,726 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghu.m@payswiff.com
+2026-11-30 14:40:34,726 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghu.m@payswiff.com, getting sellerid from DB | SELLER-H61RDUYW 
+2026-11-30 14:40:34,727 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghu.m@payswiff.com
+2026-11-30 14:40:34,850 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghu.m@payswiff.com
+2026-11-30 14:40:34,850 | INFO | EcommerceApp | vendorsLogin.py:164 | Vendor login successful | email=raghu.m@payswiff.com | role=vendor
+2026-11-30 14:40:53,054 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:650 |  vendore bussiness details information | None
+2026-11-30 14:40:53,055 | WARNING | EcommerceApp | vendors__personalDetailsAPIS.py:655 | vendore email not found in the Bussines DB File | raghu.m@payswiff.com
+2026-11-30 14:42:57,740 | WARNING | EcommerceApp | vendors__personalDetailsAPIS.py:47 | Vendor already exists
+2026-11-30 14:43:42,259 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 14:44:33,642 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:86 | Password hashing completed
+2026-11-30 14:44:33,674 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:90 | Vendor successfully added
+2026-11-30 14:44:33,675 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | POST http://localhost:8000/vendor_details
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\totalpersonalDetailsAPIS\vendors__personalDetailsAPIS.py", line 99, in create_vendor
+    token = jwt.encode(
+        jwt_payload,
+        JWT_SECRET_KEY,
+        algorithm=JWT_ALGORITHM
+    )
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\jwt\api_jwt.py", line 141, in encode
+    json_payload = self._encode_payload(
+        payload,
+        headers=headers,
+        json_encoder=json_encoder,
+    )
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\jwt\api_jwt.py", line 168, in _encode_payload
+    return json.dumps(
+           ~~~~~~~~~~^
+        payload,
+        ^^^^^^^^
+        separators=(",", ":"),
+        ^^^^^^^^^^^^^^^^^^^^^^
+        cls=json_encoder,
+        ^^^^^^^^^^^^^^^^^
+    ).encode("utf-8")
+    ^
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Users\raghu.m\AppData\Local\Python\pythoncore-3.14-64\Lib\json\encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type datetime is not JSON serializable
+when serializing dict item 'expires_at'
+2026-11-30 14:45:56,336 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-11-30 14:50:48,495 | WARNING | EcommerceApp | vendors__personalDetailsAPIS.py:47 | Vendor already exists
+2026-11-30 14:52:43,706 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:86 | Password hashing completed
+2026-11-30 14:52:43,749 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:90 | Vendor successfully added
+2026-11-30 14:52:43,750 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:105 | JWT token created
+2026-11-30 14:52:43,833 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:119 | JWT token stored in database
+2026-11-30 14:52:43,834 | INFO | EcommerceApp | vendors__personalDetailsAPIS.py:130 | JWT token sent as cookie

@@ -93,7 +93,7 @@ async def create_vendor(vendor: VendorSchema,response: Response):
         "seller_id": seller_id,
         "vendore_email": vendor.vendore_email,
         "role": "vendor",
-        "expires_at" : expire
+        "exp": expire
     }
 
     token = jwt.encode(
