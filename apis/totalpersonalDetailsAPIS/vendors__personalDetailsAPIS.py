@@ -119,7 +119,7 @@ async def create_vendor(vendor: VendorSchema,response: Response):
     logger.info("JWT token stored in database")
 
     response.set_cookie(
-        key="vendor_token",
+        key="vendor_access_token",
         value=token,
         max_age=15 * 60,
         httponly=True,

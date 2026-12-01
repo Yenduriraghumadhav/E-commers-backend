@@ -147,10 +147,10 @@ class ProductDetailsSchema(BaseModel):
     product_quantity: float = Field(gt=0)
 
 
-@router.put("/vendore-edit")
-async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSchema,jwt_token: str | None = Cookie(default=None)):
+@router.put("/vendore_edit")
+async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSchema,vendor_access_token: str | None = Cookie(default=None)):    
 
-    if not jwt_token:
+    if not vendor_access_token:
         logger.error("JWT token not provided")
 
         raise HTTPException(
@@ -167,8 +167,7 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
         )
 
     token_verification = await jwttoken_toaddProduct.find_one({
-        "vendore_email": email,
-        "token": jwt_token
+        "token": vendor_access_token
     })
 
     if not token_verification:
@@ -259,63 +258,69 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
     }
 
 
-@router.get("/vendore-get")
-async def get_vendore(userEmail:str , jwtToken : str | None = Cookie(default=None)):
+@router.get("/vendorProductget")
+async def get_vendore(email: str,seller_id: str,vendor_access_token: str | None = Cookie(default=None),):
 
-    if not jwtToken:
-        logger.error(
-            "JWT token not provided"
-        )
+    if not vendor_access_token:
+        logger.error("JWT token not provided")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Authentication required"
+            detail="Authentication required",
         )
 
-    if not userEmail:
-        logger.error(
-            "Email not provided"
-        )
+    if not email:
+        logger.error("Email not provided")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Authentication required"
+            detail="Authentication required",
         )
 
-    filteringVendoreData = jwttoken_toaddProduct.find_one({
-        "vendore_email" : userEmail,
-        "token" : jwtToken
-    })
+    if not seller_id:
+        logger.error("sellerId not provided")
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Authentication failed",
+        )
+
+    filteringVendoreData = jwttoken_toaddProduct.find_one(
+        {"token": vendor_access_token}
+    )
 
     if not filteringVendoreData:
-        logger.warning(
-            "vendoreEmail or Jwt Token not found in DB"
-        )
+        logger.warning("Jwt Token not found in DB")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Authentication Failed | Details Not Found in DB"
+            detail="Invalid Jwt Token",
         )
 
-    productsFilteringDetails = list(productDetails.find_one({ "vendor_email" : userEmail }))
+    projection = {
+        "_id": 0,
+        "product_images": 0,
+        "vendor_email": 0,
+        "seller_id": 0,
+    }
+
+    productsFilteringDetails = list(
+        productDetails.find(
+            {"vendor_email": email, "seller_id": seller_id},
+            projection,
+        )
+    )
 
     if not productsFilteringDetails:
-        logger.info(
-            f"Product details not found in DB for email | {userEmail}"
-        )
+        logger.info(f"Product details not found in DB for email | {email}")
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail={
                 "message": "No product data found for this email.",
-                "suggestion": "Please try adding a product. If the problem continues, please contact the service team."
-            }
+                "suggestion": "Please try adding a product. If the problem continues, please contact the service team.",
+            },
         )
 
-    for product in productsFilteringDetails:
-        product.pop("_id", None)
-
     return {
-        "productDetails":productsFilteringDetails,
-        "vendoreEmail" : userEmail
+        "productDetails": productsFilteringDetails,
+        "vendoreEmail": email,
     }
-
 
 @router.get("/download_vendore_productsExcel_template")
 async def download_vendore_productsExcel_template():

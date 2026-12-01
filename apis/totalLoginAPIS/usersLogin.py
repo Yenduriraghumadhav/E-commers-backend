@@ -120,14 +120,7 @@ def usersLoginChecking(data: LoginRequest, response: Response):
         secure=False,
         samesite="lax"
     )
-    response.set_cookie(
-        key="user_email",
-        value=email,
-        max_age=15 * 60,
-        httponly=True,
-        secure=False,
-        samesite="lax"
-    )
+    
     logger.info(f"Login successful | email={email}")
 
     return {

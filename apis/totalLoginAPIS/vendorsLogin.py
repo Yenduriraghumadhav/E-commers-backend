@@ -152,15 +152,6 @@ async def vendore_login(vendoresData: LoginRequest, response: Response):
         samesite="lax"
     )
 
-    response.set_cookie(
-        key="vendor_email",
-        value=email,
-        max_age=15 * 60,
-        httponly=True,
-        secure=False,
-        samesite="lax"
-    )
-
     logger.info(
         f"Vendor login successful | email={email} | role={role}"
     )

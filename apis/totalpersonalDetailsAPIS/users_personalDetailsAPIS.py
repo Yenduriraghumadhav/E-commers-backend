@@ -380,15 +380,6 @@ def usersDetailsPost(user: UserSchema, response: Response):
             samesite="lax"
         )
 
-        response.set_cookie(
-            key="user_email",
-            value=email,
-            max_age=15 * 60,
-            httponly=True,
-            secure=True,
-            samesite="lax"
-        )
-
         logger.info(
             f"Cookies sent successfully | email={email}"
         )
