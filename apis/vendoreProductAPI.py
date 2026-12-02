@@ -147,8 +147,8 @@ class ProductDetailsSchema(BaseModel):
     product_quantity: float = Field(gt=0)
 
 
-@router.put("/vendore_edit")
-async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSchema,vendor_access_token: str | None = Cookie(default=None)):    
+@router.put("/vendoreProductedit")
+async def edit_vendor(sellerids : str, productId : str, email: str,vendorData: ProductDetailsSchema,vendor_access_token: str | None = Cookie(default=None)):    
 
     if not vendor_access_token:
         logger.error("JWT token not provided")
@@ -156,6 +156,15 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Authentication required"
+        )
+
+    if not sellerids:
+        logger.error(
+            "sellerid not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "sellerId not provided"
         )
 
     if not email:
@@ -166,7 +175,16 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
             detail="Email is required"
         )
 
-    token_verification = await jwttoken_toaddProduct.find_one({
+    if not productId:
+        logger.error(
+            "prodectId not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "productId is not provided"
+        )
+
+    token_verification = jwttoken_toaddProduct.find_one({
         "token": vendor_access_token
     })
 
@@ -181,7 +199,8 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
         )
 
     vendor = await vendore_details.find_one({
-        "vendore_email": email
+        "vendore_email": email,
+        "seller_id" : sellerids
     })
 
     if not vendor:
@@ -194,18 +213,18 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
             detail="Vendor not found"
         )
 
-    seller_id = jwttoken_toaddProduct.find({
-        "seller_id" : sellerids
+    filterProducts = productDetails.find({
+        "product_id" : productId
     })
 
-    if not seller_id:
+    if not productId:
         logger.error(
-            f"Seller ID not found in DB To the| email={email}"
+            f"productId not found in DB To the| email={email}"
         )
 
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
-            detail="Seller ID not found in DB"
+            detail="productId not found in DB"
         )
 
     update_data = {
@@ -221,7 +240,7 @@ async def edit_vendor(sellerids : str , email: str,vendorData: ProductDetailsSch
 
     result = await productDetails.update_one(
         {
-            "seller_id": seller_id
+            "product_id": productId
         },
         {
             "$set": update_data
@@ -594,6 +613,106 @@ async def upload_vendore_productsExcel(vendorEmail: str,file: UploadFile = File(
     }
 
 
+class VendorDeleteClass(BaseModel):
+    sellerId : str
+    productId : str
+
+@router.delete("/vendorProductDelete")
+async def delete_data(email : str, data : VendorDeleteClass, vendor_access_token : str | None = Cookie(default=None)):
+
+    if not email:
+        logger.error(
+            "email not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "Email not provided"
+        )
+
+    if not data.sellerId:
+        logger.error(
+            "sellerId not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "sellerId not provided"
+        )
+
+    if not data.productId:
+        logger.error(
+            "productId is not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "productId not provided"
+        )
+
+    if not vendor_access_token:
+        logger.error(
+            "Jwt Token was not provided"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "Jtw Token not provided"
+        )
+
+    filteringJwtTokenDetails = jwttoken_toaddProduct.find({
+        "token" : vendor_access_token
+    })
+
+    if not filteringJwtTokenDetails:
+        logger.error(
+            "Invalid Jwt Token"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "Invalid JWT Token"
+        )
+
+    filteringEmail = vendore_details.find({
+        "vendore_email" : email
+    })
+
+    if not filteringEmail:
+        logger.error(
+            "email not found in Db"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_401_UNAUTHORIZED,
+            detail = "UnAuthorized"
+        )
+
+    deletingProduct = {
+        "seller_id" : data.sellerId,
+        "product_id" : data.productId,
+    }
+
+    deletingData = productDetails.find(deletingProduct)
+
+    if not deletingData:
+        logger.error(
+            "product not found in the DB"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_404_NOT_FOUND,
+            detail = "product not found"
+        )
+
+    result = productDetails.delete_many(deletingProduct)
+
+    if result.deleted_count == 0:
+        logger.info(
+            "product Deleted from the DB"
+        )
+        raise HTTPException(
+            status_code = status.HTTP_204_NO_CONTENT,
+            detail = "product not found in Db"
+        )
+
+    return{
+        "message" : "product Deleted successfully",
+        "productId" : data.productId
+    }
 
 
 

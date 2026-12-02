@@ -22420,3 +22420,1016 @@ TypeError: HTTPException() takes no keyword arguments
 2026-12-01 12:44:01,555 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
 2026-12-01 12:44:04,244 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
 2026-12-01 12:44:18,212 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 12:46:28,196 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 12:50:12,709 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:13,038 | WARNING | EcommerceApp | usersLogin.py:63 | Login failed | Incorrect password | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:21,425 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:21,800 | WARNING | EcommerceApp | usersLogin.py:63 | Login failed | Incorrect password | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,344 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,373 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,688 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,688 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 12:50:38,688 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,794 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 12:50:38,794 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 12:50:43,298 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 13:19:40,223 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:40,587 | WARNING | EcommerceApp | usersLogin.py:63 | Login failed | Incorrect password | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:49,823 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:49,852 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:50,194 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:50,195 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 13:19:50,195 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:50,292 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 13:19:50,292 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 13:20:00,831 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 13:20:34,491 | INFO | EcommerceApp | usersforgotPasswordAPIs.py:424 | Password reset successful | Email: raghumadhav1998@gmail.com
+2026-12-01 13:20:39,602 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 13:20:40,046 | INFO | EcommerceApp | usersLogin.py:69 | Password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 13:20:40,046 | DEBUG | EcommerceApp | usersLogin.py:90 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 13:20:40,141 | INFO | EcommerceApp | usersLogin.py:105 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-01 13:20:40,141 | INFO | EcommerceApp | usersLogin.py:124 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-01 13:20:40,274 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-01 13:20:41,925 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-01 13:20:41,955 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-01 13:20:41,984 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-01 13:20:42,014 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-01 13:20:42,045 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-01 13:20:42,058 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-01 13:20:42,058 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-01 13:20:42,674 | INFO | EcommerceApp | UsersWishListAPI.py:216 | Wishlist product IDs | email=raghumadhav1998@gmail.com | product_ids=['dec38a5b-67f4-4eba-844d-1d08a677f620', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b']
+2026-12-01 13:20:42,703 | INFO | EcommerceApp | UsersWishListAPI.py:243 | Wishlist found successfully | email=raghumadhav1998@gmail.com | total_products=2
+2026-12-01 13:20:43,204 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=4
+2026-12-01 13:20:43,204 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', 'dec38a5b-67f4-4eba-844d-1d08a677f620', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b', '56f83aae-34a4-42c3-8d32-129b549951d3']
+2026-12-01 13:20:43,233 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=4
+2026-12-01 13:20:45,334 | INFO | EcommerceApp | userLogoutAPIS.py:46 | User logged out successfully.
+2026-12-01 14:50:12,405 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 14:50:12,804 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 14:50:13,165 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 14:50:13,166 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 14:50:13,166 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 14:50:13,267 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 14:50:13,267 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 14:54:10,875 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 14:54:23,766 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:04:44,806 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:03,054 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:06,119 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:24,340 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:27,216 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:29,971 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:33,337 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:05:38,623 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:06:18,057 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:06:26,835 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:10:54,052 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:54,053 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:10:56,199 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:56,199 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:10:56,796 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:56,796 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:10:57,120 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:57,121 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:10:57,428 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:57,429 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:10:57,861 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:10:57,861 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:11:01,564 | ERROR | EcommerceApp | vendors__personalDetailsAPIS.py:406 | Vendor access token was not provided
+2026-12-01 15:11:31,721 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 15:11:31,752 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 15:11:32,035 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 15:11:32,036 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 15:11:32,036 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 15:11:32,140 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 15:11:32,141 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 15:13:33,046 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:35,768 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:39,864 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:42,800 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:45,562 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:50,146 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:54,979 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:56,460 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:13:58,174 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:14:56,725 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:14:58,550 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:00,266 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:04,845 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:12,677 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:15,131 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:21,265 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:27,550 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:41,641 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:43,487 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:44,723 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:48,668 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:50,554 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:15:55,251 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:03,605 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:07,541 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:10,567 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:13,867 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:19,455 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:27,103 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:30,304 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:46,579 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:16:57,342 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:03,721 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:08,618 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:10,574 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:13,103 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:26,106 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:31,998 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:34,667 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:17:39,346 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:05,233 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:08,173 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:11,700 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:21,768 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:24,687 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:31,658 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:48,187 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:51,206 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:54,437 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:55,812 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:18:57,703 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:01,758 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:05,877 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:13,066 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:15,908 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:21,773 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:25,965 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:28,887 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:19:31,560 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:04,961 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:08,095 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:14,968 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:19,953 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:23,491 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:29,037 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:20:31,734 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:24:39,074 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:24:49,625 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:24:53,263 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:24:56,774 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:17,076 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:20,245 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:22,893 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:24,689 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:27,982 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:29,620 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:31,410 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:33,315 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:36,507 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:42,902 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:49,927 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:25:54,668 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:26:00,402 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:26:07,836 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:26:42,118 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:27:22,171 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:27:40,137 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:27:40,137 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:27:42,757 | ERROR | EcommerceApp | vendoreProductAPI.py:265 | JWT token not provided
+2026-12-01 15:27:42,757 | ERROR | EcommerceApp | main.py:30 | Unhandled exception | GET http://localhost:8000/vendorProductget?email=raghumadhav1998@gmail.com&seller_id=SELLER-AMPZC6CY
+Traceback (most recent call last):
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 96, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\cors.py", line 154, in simple_response
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\routing.py", line 670, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2734, in app
+    await route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1780, in handle
+    await self.original_router.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 2789, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1800, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 1279, in handle
+    await app(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 158, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 144, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 706, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\.venv\Lib\site-packages\fastapi\routing.py", line 352, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\raghu.m\Documents\appEcommers_project\apis\vendoreProductAPI.py", line 266, in get_vendore
+    raise HTTPException(
+          ~~~~~~~~~~~~~^
+        status_code=status.HTTP_401_UNAUTHORIZED,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        detail="Authentication required",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+TypeError: HTTPException() takes no keyword arguments
+2026-12-01 15:27:43,793 | ERROR | EcommerceApp | vendors__personalDetailsAPIS.py:406 | Vendor access token was not provided
+2026-12-01 15:27:55,807 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 15:27:55,837 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 15:27:56,160 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 15:27:56,160 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 15:27:56,160 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 15:27:56,244 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 15:27:56,244 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 15:28:19,355 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:22,139 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:33,257 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:37,759 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:46,285 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:51,976 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:55,210 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:28:58,137 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:29:11,258 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:29:14,667 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:29:17,357 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:30:55,606 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:00,718 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:07,300 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:11,393 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:14,602 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:18,871 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:21,479 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:27,024 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:31:29,854 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:33:52,253 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:33:58,472 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:01,276 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:04,303 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:07,324 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:10,659 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:15,137 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:27,131 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:34,163 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:36,818 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:40,446 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:34:45,474 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:35:59,373 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:36:05,106 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:36:58,055 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:37:03,834 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:37:08,540 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:37:11,461 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:42:27,935 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:42:30,834 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:42:31,976 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 15:42:32,014 | ERROR | EcommerceApp | VendoreLogoutAPIS.py:28 | Logout verification failed , for token 
+2026-12-01 15:42:32,045 | ERROR | EcommerceApp | VendoreLogoutAPIS.py:28 | Logout verification failed , for token 
+2026-12-01 15:42:53,509 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:42:56,340 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:42:59,025 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:43:08,014 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:00,692 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:04,387 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:09,590 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:12,208 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:19,610 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:22,975 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:31,094 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:33,941 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:43,234 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:44:45,821 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:02,455 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:05,657 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:08,678 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:11,900 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:20,312 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:23,036 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:32,060 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:44,176 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:47,926 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:53,289 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:45:56,263 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:06,176 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:20,765 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:23,688 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:42,896 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:45,717 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:51,871 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:46:53,654 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:47:32,620 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:48:57,203 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:08,553 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:11,314 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:17,945 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:22,158 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:24,775 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:27,518 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:34,192 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:37,570 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:43,892 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:48,568 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:50,944 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:53,577 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:49:59,049 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:06,525 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:09,595 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:12,509 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:15,425 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:21,151 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:22,472 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:28,482 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:37,288 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:41,201 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:44,614 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:46,328 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:51,801 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:50:58,843 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:51:01,729 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:51:06,436 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:51:26,028 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:51:30,647 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:21,009 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:35,410 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:43,104 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:46,080 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:49,032 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:50,522 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:54,747 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:52:56,523 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:53:10,787 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:00,118 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:05,052 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:14,136 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:17,042 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:19,959 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:26,312 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:30,777 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:34,807 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:36,991 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:40,237 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:44,875 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:48,072 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:55,739 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:54:58,477 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:01,472 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:07,509 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:16,038 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:20,560 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:24,478 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:31,605 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:34,482 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:37,690 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:42,708 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:45,425 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:55:55,918 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:06,402 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:12,959 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:16,980 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:19,985 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:27,573 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:30,449 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:35,243 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:42,958 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:45,772 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:49,755 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:56,856 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:56:59,600 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:58:27,521 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:58:30,261 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:58:33,511 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:59:08,069 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 15:59:23,280 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:19:31,214 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 16:19:31,250 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 16:19:31,605 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 16:19:31,605 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 16:19:31,607 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 16:19:31,713 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 16:19:31,714 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 16:21:22,104 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 16:25:21,670 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:25:28,777 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:40:41,591 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:40:47,833 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:40:50,863 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:41:05,694 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:41:24,290 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:41:27,707 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:41:33,980 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:41:43,637 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:42:31,818 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:43:41,938 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:43:46,983 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:43:50,805 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:43:57,758 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:44:08,640 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:44:12,301 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:44:15,124 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:44:17,871 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:44:21,079 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:00,476 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:23,302 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:32,875 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:35,782 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:38,941 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:44,911 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:45:47,631 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:46:08,852 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:46:13,351 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:48:34,163 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:48:37,174 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:48:40,118 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:49:05,871 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:49:10,932 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 16:49:13,686 | INFO | EcommerceApp | usersLogin.py:5 | 🔥 USER LOGIN MODULE LOADED
+2026-12-01 17:39:07,337 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:07,775 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:08,137 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:08,137 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 17:39:08,144 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:08,261 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:08,262 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 17:39:28,605 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:28,634 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:28,980 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:28,980 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 17:39:28,980 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:29,067 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 17:39:29,067 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 17:41:06,552 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 17:41:06,581 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 17:41:06,869 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 17:41:06,869 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 17:41:06,870 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 17:41:06,954 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 17:41:06,955 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 18:23:29,646 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 18:23:29,680 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 18:23:30,045 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 18:23:30,046 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 18:23:30,047 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 18:23:30,159 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 18:23:30,160 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 18:23:46,290 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 18:24:23,396 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:23,425 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:23,720 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:23,720 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 18:24:23,720 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:23,806 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:23,806 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 18:24:26,526 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-01 18:24:44,306 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:44,338 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:44,647 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:44,647 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-01 18:24:44,648 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:44,733 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-01 18:24:44,733 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-01 18:24:46,936 | INFO | EcommerceApp | VendoreLogoutAPIS.py:42 | Vendor logout successfuldeleted_login=1
+2026-12-02 10:12:34,831 | INFO | EcommerceApp | vendorsLogin.py:28 | Vendor login attempt started | email=raghumadhav1998@gmail.com
+2026-12-02 10:12:35,260 | DEBUG | EcommerceApp | vendorsLogin.py:62 | Vendor found in database | email=raghumadhav1998@gmail.com
+2026-12-02 10:12:35,590 | INFO | EcommerceApp | vendorsLogin.py:77 | Vendor password verification successful | email=raghumadhav1998@gmail.com
+2026-12-02 10:12:35,591 | INFO | EcommerceApp | vendorsLogin.py:85 | for vendore email | raghumadhav1998@gmail.com, getting sellerid from DB | SELLER-AMPZC6CY 
+2026-12-02 10:12:35,591 | DEBUG | EcommerceApp | vendorsLogin.py:116 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-02 10:12:35,708 | INFO | EcommerceApp | vendorsLogin.py:133 | Vendor product JWT stored successfully | email=raghumadhav1998@gmail.com
+2026-12-02 10:12:35,709 | INFO | EcommerceApp | vendorsLogin.py:155 | Vendor login successful | email=raghumadhav1998@gmail.com | role=vendor
+2026-12-02 10:35:55,058 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-02 10:35:55,428 | INFO | EcommerceApp | usersLogin.py:69 | Password verification successful | email=raghumadhav1998@gmail.com
+2026-12-02 10:35:55,429 | DEBUG | EcommerceApp | usersLogin.py:90 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-02 10:35:55,522 | INFO | EcommerceApp | usersLogin.py:105 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 10:35:55,523 | INFO | EcommerceApp | usersLogin.py:124 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 10:35:55,678 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 10:47:07,129 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 10:48:38,173 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 10:48:41,087 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 10:56:30,253 | ERROR | EcommerceApp | ProductsAPI.py:19 | JWT TOKEN Not Provided
+2026-12-02 11:21:49,120 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-02 11:21:49,924 | INFO | EcommerceApp | usersLogin.py:69 | Password verification successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:21:49,926 | DEBUG | EcommerceApp | usersLogin.py:90 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-02 11:21:50,025 | INFO | EcommerceApp | usersLogin.py:105 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:21:50,026 | INFO | EcommerceApp | usersLogin.py:124 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:21:50,138 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:22:04,360 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:69 | Add to cart request | userEmail=raghumadhav1998@gmail.com | product_id=dec38a5b-67f4-4eba-844d-1d08a677f620
+2026-12-02 11:22:04,388 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:81 | Product already exists in cart | userEmail=raghumadhav1998@gmail.com | product_id=dec38a5b-67f4-4eba-844d-1d08a677f620
+2026-12-02 11:22:08,614 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=4
+2026-12-02 11:22:08,614 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', 'dec38a5b-67f4-4eba-844d-1d08a677f620', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b', '56f83aae-34a4-42c3-8d32-129b549951d3']
+2026-12-02 11:22:08,644 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=4
+2026-12-02 11:22:11,623 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:22:26,600 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:02,403 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:04,259 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:05,903 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:19,670 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:34,945 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:23:45,834 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:28:48,171 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:30:19,369 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:30:20,514 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:32:01,145 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:32:05,045 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:32:12,801 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:32:18,622 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:32:24,682 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:33:55,274 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:35:34,563 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:38:47,239 | ERROR | EcommerceApp | ProductsAPI.py:19 | JWT TOKEN Not Provided
+2026-12-02 11:38:52,372 | INFO | EcommerceApp | usersLogin.py:32 | Login attempt started | email=raghumadhav1998@gmail.com
+2026-12-02 11:38:52,750 | INFO | EcommerceApp | usersLogin.py:69 | Password verification successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:38:52,750 | DEBUG | EcommerceApp | usersLogin.py:90 | Vendor JWT generated | email=raghumadhav1998@gmail.com
+2026-12-02 11:38:52,845 | INFO | EcommerceApp | usersLogin.py:105 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:38:52,845 | INFO | EcommerceApp | usersLogin.py:124 | Login successful | email=raghumadhav1998@gmail.com
+2026-12-02 11:38:52,943 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:39:23,893 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:39:44,760 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:41:11,872 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:41:16,070 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:69 | Add to cart request | userEmail=raghumadhav1998@gmail.com | product_id=dec38a5b-67f4-4eba-844d-1d08a677f620
+2026-12-02 11:41:16,104 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:81 | Product already exists in cart | userEmail=raghumadhav1998@gmail.com | product_id=dec38a5b-67f4-4eba-844d-1d08a677f620
+2026-12-02 11:41:18,248 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:69 | Add to cart request | userEmail=raghumadhav1998@gmail.com | product_id=514fe7ed-62b1-49ee-b3a3-0ee585243e04
+2026-12-02 11:41:18,320 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:104 | Product added to cart successfully | userEmail=raghumadhav1998@gmail.com | product_id=514fe7ed-62b1-49ee-b3a3-0ee585243e04
+2026-12-02 11:44:37,251 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:44:37,251 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:44:37,384 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:44:37,411 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:44:37,442 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:44:37,468 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:44:37,497 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:44:42,652 | INFO | EcommerceApp | orderTrackingAPI.py:172 | order cancel is enter in the vendoreperspose Db file | {'_id': ObjectId('6b041e1aa4e4b0e68f9a0cf2'), 'orderEmail': 'raghumadhav1998@gmail.com', 'order_id': '5a7e3a5b-4fba-495d-94b7-3eca7c795135', 'seller_id': 'SELLER-AMPZC6CY', 'productId': '4988b6cf-411a-4e8f-925a-da1f0df8e530', 'Quality': '1', 'OrderPrice': 149.99, 'CancelOrder': 'Not Cancelled', 'orderDate': datetime.datetime(2026, 11, 23, 11, 6, 2, 860000)}
+2026-12-02 11:44:42,711 | INFO | EcommerceApp | orderTrackingAPI.py:203 | Cancellation record saved. ID: 6b0fb752678e52c16c146277
+2026-12-02 11:44:56,034 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:44:56,063 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:44:56,091 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:44:56,126 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:44:56,174 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:44:56,174 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:45:02,859 | INFO | EcommerceApp | orderTrackingAPI.py:172 | order cancel is enter in the vendoreperspose Db file | {'_id': ObjectId('6b041e1ba4e4b0e68f9a0cf5'), 'orderEmail': 'raghumadhav1998@gmail.com', 'order_id': '5a7e3a5b-4fba-495d-94b7-3eca7c795135', 'seller_id': 'SELLER-AMPZC6CY', 'productId': 'dec38a5b-67f4-4eba-844d-1d08a677f620', 'Quality': '1', 'OrderPrice': 229.5, 'CancelOrder': 'Not Cancelled', 'orderDate': datetime.datetime(2026, 11, 23, 11, 6, 3, 61000)}
+2026-12-02 11:45:02,915 | INFO | EcommerceApp | orderTrackingAPI.py:203 | Cancellation record saved. ID: 6b0fb766678e52c16c146278
+2026-12-02 11:45:05,151 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:45:05,192 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:45:05,221 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:45:05,224 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:45:05,225 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:00,255 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:00,285 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:00,315 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:00,319 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:00,320 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:01,828 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:01,829 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:01,971 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:02,003 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:02,030 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:02,596 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:02,624 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:02,659 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:02,667 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:02,667 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:04,098 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=5
+2026-12-02 11:46:04,099 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', 'dec38a5b-67f4-4eba-844d-1d08a677f620', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b', '56f83aae-34a4-42c3-8d32-129b549951d3', '514fe7ed-62b1-49ee-b3a3-0ee585243e04']
+2026-12-02 11:46:04,127 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=5
+2026-12-02 11:46:07,722 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=4
+2026-12-02 11:46:07,722 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', 'dec38a5b-67f4-4eba-844d-1d08a677f620', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b', '56f83aae-34a4-42c3-8d32-129b549951d3']
+2026-12-02 11:46:07,750 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=4
+2026-12-02 11:46:09,576 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=3
+2026-12-02 11:46:09,576 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', '22486e8a-944a-4c2c-a668-dfbcb7f3c92b', '56f83aae-34a4-42c3-8d32-129b549951d3']
+2026-12-02 11:46:09,604 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=3
+2026-12-02 11:46:11,013 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:166 | Cart data found | email=raghumadhav1998@gmail.com | count=2
+2026-12-02 11:46:11,013 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:187 | Product IDs from cart | email=raghumadhav1998@gmail.com | product_ids=['4988b6cf-411a-4e8f-925a-da1f0df8e530', '56f83aae-34a4-42c3-8d32-129b549951d3']
+2026-12-02 11:46:11,039 | INFO | EcommerceApp | UsersADDTOCARTAPI.py:215 | Products found in productDetails | email=raghumadhav1998@gmail.com | count=2
+2026-12-02 11:46:34,433 | INFO | EcommerceApp | userOrdersAPI.py:95 | New checkout started. order_id=1a365026-c500-4a53-9d64-3e332548c13b
+2026-12-02 11:46:34,433 | INFO | EcommerceApp | userOrdersAPI.py:104 | Product ID from frontend: 4988b6cf-411a-4e8f-925a-da1f0df8e530
+2026-12-02 11:46:34,535 | INFO | EcommerceApp | userOrdersAPI.py:177 | Order product inserted. order_id=1a365026-c500-4a53-9d64-3e332548c13b, productId=4988b6cf-411a-4e8f-925a-da1f0df8e530
+2026-12-02 11:46:34,575 | INFO | EcommerceApp | userOrdersAPI.py:215 | Tracking created successfully. order_id=1a365026-c500-4a53-9d64-3e332548c13b, productId=4988b6cf-411a-4e8f-925a-da1f0df8e530
+2026-12-02 11:46:34,604 | INFO | EcommerceApp | userOrdersAPI.py:236 | getting product price | {'_id': ObjectId('6ac61eef978901c32fd35438'), 'product_id': '4988b6cf-411a-4e8f-925a-da1f0df8e530', 'product_name': 'Wireless Noise-Canceling Headphones', 'brand_name': 'AuraSound', 'category': 'Electronics', 'description': 'Premium over-ear wireless headphones with active noise cancellation and 30-hour battery life.', 'bullet_points': '• Active Noise Cancellation (ANC)\n• 30-hour playback time\n• Fast USB-C charging\n• Bluetooth 5.2 connectivity', 'product_price': 149.99, 'product_mrp': 199.99, 'product_quantity': 45, 'vendor_email': 'raghumadhav1998@gmail.com', 'seller_id': 'SELLER-AMPZC6CY'}
+2026-12-02 11:46:34,605 | INFO | EcommerceApp | userOrdersAPI.py:251 | productprice is 149.99
+2026-12-02 11:46:34,635 | INFO | EcommerceApp | userOrdersAPI.py:268 | vendor order details stored successfully in Db | 6b0fb7c2678e52c16c14627b
+2026-12-02 11:46:34,635 | INFO | EcommerceApp | userOrdersAPI.py:104 | Product ID from frontend: 56f83aae-34a4-42c3-8d32-129b549951d3
+2026-12-02 11:46:34,720 | INFO | EcommerceApp | userOrdersAPI.py:177 | Order product inserted. order_id=1a365026-c500-4a53-9d64-3e332548c13b, productId=56f83aae-34a4-42c3-8d32-129b549951d3
+2026-12-02 11:46:34,751 | INFO | EcommerceApp | userOrdersAPI.py:215 | Tracking created successfully. order_id=1a365026-c500-4a53-9d64-3e332548c13b, productId=56f83aae-34a4-42c3-8d32-129b549951d3
+2026-12-02 11:46:34,779 | INFO | EcommerceApp | userOrdersAPI.py:236 | getting product price | {'_id': ObjectId('6ac61eef978901c32fd3543c'), 'product_id': '56f83aae-34a4-42c3-8d32-129b549951d3', 'product_name': 'Organic Colombian Whole Bean Coffee', 'brand_name': 'RoastMaster', 'category': 'Grocery', 'description': 'Single-origin medium roast whole bean coffee with rich notes of chocolate and toasted hazelnut.', 'bullet_points': '• 100% Arabica beans\n• Ethically sourced & Fair Trade\n• Medium roast profile\n• 2 lb resealable bag', 'product_price': 18.5, 'product_mrp': 22.99, 'product_quantity': 110, 'vendor_email': 'raghumadhav1998@gmail.com', 'seller_id': 'SELLER-AMPZC6CY'}
+2026-12-02 11:46:34,779 | INFO | EcommerceApp | userOrdersAPI.py:251 | productprice is 18.5
+2026-12-02 11:46:34,808 | INFO | EcommerceApp | userOrdersAPI.py:268 | vendor order details stored successfully in Db | 6b0fb7c2678e52c16c14627e
+2026-12-02 11:46:34,809 | INFO | EcommerceApp | userOrdersAPI.py:302 | Order emails scheduled. order_id=1a365026-c500-4a53-9d64-3e332548c13b, user=raghumadhav1998@gmail.com, vendor_count=1
+2026-12-02 11:46:34,809 | INFO | EcommerceApp | userOrdersAPI.py:309 | Order completed successfully. order_id=1a365026-c500-4a53-9d64-3e332548c13b, user=raghumadhav1998@gmail.com
+2026-12-02 11:46:34,898 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:34,926 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:34,953 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:46:34,980 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:46:35,010 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:35,014 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:35,014 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:39,691 | INFO | EcommerceApp | orderTrackingAPI.py:172 | order cancel is enter in the vendoreperspose Db file | {'_id': ObjectId('6b0fb7c2678e52c16c14627e'), 'orderEmail': 'raghumadhav1998@gmail.com', 'order_id': '1a365026-c500-4a53-9d64-3e332548c13b', 'seller_id': 'SELLER-AMPZC6CY', 'productId': '56f83aae-34a4-42c3-8d32-129b549951d3', 'Quality': '1', 'OrderPrice': 18.5, 'CancelOrder': 'Not Cancelled', 'orderDate': datetime.datetime(2026, 12, 2, 6, 16, 34, 779000)}
+2026-12-02 11:46:39,748 | INFO | EcommerceApp | orderTrackingAPI.py:203 | Cancellation record saved. ID: 6b0fb7c7678e52c16c14627f
+2026-12-02 11:46:39,887 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:39,916 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:39,946 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:46:39,973 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:39,975 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:39,975 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:49,139 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 6
+2026-12-02 11:46:49,170 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 5
+2026-12-02 11:46:49,203 | INFO | EcommerceApp | userOrdersAPI.py:383 | product quality : 1
+2026-12-02 11:46:49,232 | INFO | EcommerceApp | userOrdersAPI.py:436 | User order data sent successfully for raghumadhav1998@gmail.com
+2026-12-02 11:46:49,246 | INFO | EcommerceApp | orderTrackingAPI.py:23 | ========== /trakingUserOrder CALLED ==========
+2026-12-02 11:46:49,246 | INFO | EcommerceApp | orderTrackingAPI.py:27 | email=raghumadhav1998@gmail.com, role=user
+2026-12-02 11:46:52,094 | INFO | EcommerceApp | ProductsAPI.py:43 | Permanent User
+2026-12-02 11:47:00,106 | INFO | EcommerceApp | userLogoutAPIS.py:46 | User logged out successfully.
